@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="110dp"
+    android:viewportWidth="110"
+    android:viewportHeight="110">
+
+    <!-- Office Building -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#173B70"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M10,90 L10,32 L48,15 L48,90 Z"/>
+
+    <!-- Building Windows -->
+    <path
+        android:fillColor="#173B70"
+        android:pathData="M19,38h7v8h-7z M34,30h7v8h-7z
+        M19,54h7v8h-7z M34,47h7v8h-7z
+        M19,70h7v8h-7z M34,64h7v8h-7z"/>
+
+    <!-- Calendar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#173B70"
+        android:strokeWidth="3"
+        android:pathData="M55,49 L96,49 L96,90 L55,90 Z"/>
+
+    <!-- Calendar Header -->
+    <path
+        android:fillColor="#DCEAF7"
+        android:pathData="M56.5,50.5 L94.5,50.5 L94.5,63 L56.5,63 Z"/>
+
+    <!-- Calendar Rings -->
+    <path
+        android:strokeColor="#173B70"
+        android:strokeWidth="3"
+        android:pathData="M67,44 L67,55 M84,44 L84,55"/>
+
+    <!-- Calendar Dates -->
+    <path
+        android:fillColor="#173B70"
+        android:pathData="M64,69h6v6h-6z M76,69h6v6h-6z
+        M64,80h6v6h-6z M76,80h6v6h-6z"/>
+
+</vector>

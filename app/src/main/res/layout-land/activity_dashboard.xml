@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="20dp">
+
+        <!-- LEFT SECTION: APPLICATION BRANDING -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.9"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SHARED OFFICE"
+                android:fontFamily="sans-serif"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.025"
+                android:textColor="#111111"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SPACE BOOKING"
+                android:fontFamily="sans-serif"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.025"
+                android:textColor="#111111"
+                android:gravity="center"/>
+
+            <ImageView
+                android:layout_width="105dp"
+                android:layout_height="105dp"
+                android:src="@drawable/ic_office_booking"
+                android:contentDescription="Office Booking Logo"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="EMPLOYEE DASHBOARD"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#173B70"
+                android:gravity="center"
+                android:background="#DCEAF7"
+                android:padding="10dp"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="WELCOME, EMPLOYEE"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.025"
+                android:textColor="#173B70"
+                android:gravity="center"
+                android:layout_marginTop="16dp"/>
+
+        </LinearLayout>
+
+        <!-- DIVIDER -->
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="#DCEAF7"/>
+
+        <!-- RIGHT SECTION: NAVIGATION BUTTONS -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="16dp">
+
+            <!-- AVAILABLE ROOMS -->
+
+            <LinearLayout
+                android:id="@+id/availableRoomsButton"
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_dashboard_button"
+                android:padding="10dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="55dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_room"
+                    android:contentDescription="Available Rooms"
+                    android:padding="5dp"/>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="40dp"
+                    android:background="#173B70"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="VIEW AVAILABLE ROOMS"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#173B70"
+                    android:padding="6dp"/>
+
+            </LinearLayout>
+
+            <!-- REQUEST ROOM BOOKING -->
+
+            <LinearLayout
+                android:id="@+id/requestBookingButton"
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_dashboard_button"
+                android:padding="10dp"
+                android:layout_marginTop="16dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="55dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_calender"
+                    android:contentDescription="Request Room Booking"
+                    android:padding="5dp"/>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="40dp"
+                    android:background="#173B70"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="REQUEST ROOM BOOKING"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#173B70"
+                    android:padding="6dp"/>
+
+            </LinearLayout>
+
+            <!-- MY BOOKINGS -->
+
+            <LinearLayout
+                android:id="@+id/myBookingsButton"
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_dashboard_button"
+                android:padding="10dp"
+                android:layout_marginTop="16dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="55dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_my_booking"
+                    android:contentDescription="My Bookings"
+                    android:padding="5dp"/>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="40dp"
+                    android:background="#173B70"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="MY BOOKINGS"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#173B70"
+                    android:padding="6dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

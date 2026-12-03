@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- APPLICATION NAME -->
+    <string name="app_name">Shared Office Space Booking</string>
+
+    <!-- ROOM OPTIONS -->
+    <string-array name="room_options">
+        <item>Meeting Room 1</item>
+        <item>Meeting Room 2</item>
+        <item>Meeting Room 3</item>
+        <item>Meeting Room 4</item>
+        <item>Meeting Room 5</item>
+        <item>Seminar Room 1</item>
+        <item>Seminar Room 2</item>
+    </string-array>
+
+</resources>

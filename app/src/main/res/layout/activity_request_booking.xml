@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp"
+        android:gravity="center_horizontal">
+
+        <!-- APPLICATION TITLE -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SHARED OFFICE"
+            android:fontFamily="sans-serif"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.025"
+            android:textColor="#111111"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SPACE BOOKING"
+            android:fontFamily="sans-serif"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.025"
+            android:textColor="#111111"
+            android:gravity="center"/>
+
+        <!-- APPLICATION LOGO -->
+
+        <ImageView
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:src="@drawable/ic_office_booking"
+            android:contentDescription="Office Booking Logo"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"/>
+
+        <!-- PAGE HEADING -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="REQUEST ROOM BOOKING"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.025"
+            android:textColor="#173B70"
+            android:gravity="center"
+            android:background="#DCEAF7"/>
+
+        <!-- SELECTED ROOM LABEL -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SELECTED ROOM"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"
+            android:layout_marginTop="15dp"/>
+
+        <!-- ROOM DROPDOWN -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_input"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_room"
+                android:contentDescription="Room Icon"
+                android:padding="7dp"
+                android:scaleType="fitCenter"/>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="30dp"
+                android:background="#AABBD0"/>
+
+            <Spinner
+                android:id="@+id/roomSpinner"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:entries="@array/room_options"
+                android:spinnerMode="dropdown"
+                android:paddingStart="8dp"
+                android:paddingEnd="4dp"
+                android:background="@android:color/transparent"
+                android:gravity="center_vertical"/>
+
+        </LinearLayout>
+
+        <!-- DATE LABEL -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DATE"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"
+            android:layout_marginTop="10dp"/>
+
+        <!-- DATE INPUT -->
+
+        <EditText
+            android:id="@+id/bookingDate"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:hint="Select Date"
+            android:textSize="13sp"
+            android:textColor="#222222"
+            android:textColorHint="#888888"
+            android:padding="8dp"
+            android:singleLine="true"
+            android:focusable="false"
+            android:clickable="true"
+            android:background="@drawable/bg_input"
+            android:drawableStart="@drawable/ic_calender"
+            android:drawablePadding="10dp"/>
+
+        <!-- START TIME LABEL -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="START TIME"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"
+            android:layout_marginTop="10dp"/>
+
+        <!-- START TIME INPUT -->
+
+        <EditText
+            android:id="@+id/bookingStartTime"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:hint="Select Start Time"
+            android:textSize="13sp"
+            android:textColor="#222222"
+            android:textColorHint="#888888"
+            android:padding="8dp"
+            android:singleLine="true"
+            android:focusable="false"
+            android:clickable="true"
+            android:background="@drawable/bg_input"
+            android:drawableStart="@drawable/ic_clock"
+            android:drawablePadding="10dp"/>
+
+        <!-- END TIME LABEL -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="END TIME"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"
+            android:layout_marginTop="10dp"/>
+
+        <!-- END TIME INPUT -->
+
+        <EditText
+            android:id="@+id/bookingEndTime"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:hint="Select End Time"
+            android:textSize="13sp"
+            android:textColor="#222222"
+            android:textColorHint="#888888"
+            android:padding="8dp"
+            android:singleLine="true"
+            android:focusable="false"
+            android:clickable="true"
+            android:background="@drawable/bg_input"
+            android:drawableStart="@drawable/ic_clock"
+            android:drawablePadding="10dp"/>
+
+        <!-- SUBMIT REQUEST BUTTON -->
+
+        <LinearLayout
+            android:id="@+id/submitRequestButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:background="@drawable/bg_dashboard_button"
+            android:layout_marginTop="18dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_calender"
+                android:contentDescription="Submit Booking"
+                android:padding="7dp"/>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="35dp"
+                android:background="#173B70"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:text="SUBMIT REQUEST"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.025"
+                android:textColor="#173B70"/>
+
+        </LinearLayout>
+
+        <!-- BACK BUTTON -->
+
+        <LinearLayout
+            android:id="@+id/backButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:background="@drawable/bg_dashboard_button"
+            android:layout_marginTop="10dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_back"
+                android:contentDescription="Back"
+                android:padding="7dp"/>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="35dp"
+                android:background="#173B70"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:text="BACK"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.025"
+                android:textColor="#173B70"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
